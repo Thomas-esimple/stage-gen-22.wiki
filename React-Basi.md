@@ -2,15 +2,15 @@
 ## Linguaggi utilizzati:
 * Javascript (in futuro TypeScript);
 * Porzioni di JSX (estensione JS simile a HTML che serve per descrivere i componenti;  
-## Initial commit (nozioni di base)
+## **Initial commit** (nozioni di base)
 asasd
-## Dynamic commit
+## **Dynamic commit**
 sadasd
-## Refactor commit
+## **Refactor commit**
 asdsda
-## Delete commit
+## **Delete commit**
 asdas
-## Final commit (aggiunta contatore)
+## **Final commit** (aggiunta contatore)
 ## Comandi utili
 * npx create-react-app nomeApp : Creazione applicazione react
 * npm install bootstrap : Istallazione librerie di Bootstrap
