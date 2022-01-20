@@ -33,9 +33,7 @@ La funzione creata (**handleDelete**) si occupa di aggiornare la lista dei compo
 **È importantissimo utilizzare la funzione setState** poiché avvisa react che deve aggiornare tutti i componenti della pagina web (sostanzialmente esegue nuovamente tutti i render() di tutti i componenti) oltre che prevenire problemi dovuti all’aggiornamento diretto dello state. 
 
 Per rendere possibile il passaggio di una funzione da padre a figlio è sufficiente passarla come parametro al componente in questo modo: 
-
 <Card key={card.id} onDelete={this.handleDelete} card={card} />
-
 Successivamente all’interno della componente card è sufficiente aggiungere la funzione al momento dell’onClick. 
 ## **Final commit** (aggiunta contatore)
 ## Comandi utili
