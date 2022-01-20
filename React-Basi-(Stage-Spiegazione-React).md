@@ -38,6 +38,7 @@ Per rendere possibile il passaggio di una funzione da padre a figlio è sufficie
 
 Successivamente all’interno della componente card è sufficiente aggiungere la funzione al momento dell’onClick. 
 ## **Final commit** (aggiunta contatore)
+Analogamente alla funzione handeDelete ne è stata aggiunta un'altra collegata ad un bottone che incrementi le quantità
 ## Comandi utili
 * npx create-react-app nomeApp : Creazione applicazione react
 * npm install bootstrap : Istallazione librerie di Bootstrap
