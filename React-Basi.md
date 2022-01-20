@@ -18,7 +18,11 @@ Innanzitutto tutte le funzioni sono state convertite in classi (questo per dare 
 
 Da ora in poi tutte le parti statiche della classe card saranno sostituite da delle variabili js, **possiamo vedere la classe App come la classe PADRE che passa i valori necessari alle classi FIGLIE** (Card per esempio). Per rendere le variabili inizializzabili dal padre è necessario scrivere **this.props.variabile** (in react i props sono i dati passati dal componente padre e ricevuti dal componente figlio). 
 ## **Refactor commit**
-asdsda
+I class component possono avere un loro stato (cioè poter conservare variabili sotto forma di stringhe, numeri ecc.…).  
+
+In questo caso abbiamo utilizzato la funzione map per creare un componente Card per ogni elemento contenuto all’interno della lista cards. 
+
+**Inoltre viene creato un oggetto card (a cui passiamo la card corrente) i cui attributi verranno inizializzati direttamente all’interno di Card.js tramite this.props.card.attributo**. 
 ## **Delete commit**
 asdas
 ## **Final commit** (aggiunta contatore)
