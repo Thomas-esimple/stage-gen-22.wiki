@@ -34,13 +34,13 @@ La funzione creata (**handleDelete**) si occupa di aggiornare la lista dei compo
 
 Per rendere possibile il passaggio di una funzione da padre a figlio è sufficiente passarla come parametro al componente in questo modo: 
 
-**<Card **
+**<Card
 
-**key={card.id} **
+key={card.id} 
 
-**onDelete={this.handleDelete} **
+onDelete={this.handleDelete}
 
-**card={card} /> **
+card={card} /> **
 
 Successivamente all’interno della componente card è sufficiente aggiungere la funzione al momento dell’onClick. 
 ## **Final commit** (aggiunta contatore)
