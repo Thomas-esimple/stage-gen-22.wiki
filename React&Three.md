@@ -58,14 +58,15 @@ Per inserire i valori (passandoli dalla app) sarà necessario definire una inter
 
 ## Aggiunta ombra (r3f-shadow commit)
 
-* Definire la presenza delle ombre all’interno del Canvas: Canvas shadows={{ type: BasicShadowMap }}; 
+* Definire la presenza delle ombre all’interno del Canvas: **Canvas shadows={{ type: BasicShadowMap }}**; 
 
-* Aggiungere la proprietà castShadow all’interno del cubo (che farà ombra sul piano) e sulle luci (che permetteranno al cubo di fare ombre); 
+* Aggiungere la proprietà **castShadow all’interno** del cubo (che farà ombra sul piano) e sulle luci (che permetteranno al cubo di fare ombre); 
 
-* Aggiungere la proprietà receiveShadow all’interno del piano che riceverà l’ombra in modo che possa mostrarla; 
+* Aggiungere la proprietà **receiveShadow** all’interno del piano che riceverà l’ombra in modo che possa mostrarla; 
 
 * Diminuire l’intensità della luce porta un’ombra più scusa (poiché l’ombra è il punto in cui la luce non arriva); 
 
-Portare la luce sopra al quadrato creerà una ombra più piccola;  
+* Portare la luce sopra al quadrato creerà una ombra più piccola;
+  
 ## Animazioni: Da definire
 # [Documentazione ufficiale](https://docs.pmnd.rs/react-three-fiber/getting-started/your-first-scene)
