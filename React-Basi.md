@@ -11,7 +11,6 @@ asdsda
 ## Delete commit
 asdas
 ## Final commit (aggiunta contatore)
-asdasd
 ##Comandi utili
 * npx create-react-app nomeApp : Creazione applicazione react
 * npm install bootstrap : Istallazione librerie di Bootstrap
