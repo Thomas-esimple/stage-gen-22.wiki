@@ -5,7 +5,8 @@
 ## **Initial commit** (nozioni di base)
 asasd
 ## **Dynamic commit**
-sadasd![](file:///C:/Users/Stage%202022/Desktop/immagini/Panoramica.PNG)
+sadasd
+![](file:///C:/Users/Stage%202022/Desktop/immagini/Panoramica.PNG)
 ## **Refactor commit**
 asdsda
 ## **Delete commit**
