@@ -8,8 +8,14 @@ Struttura App,js:
 * Area import (in futuro anche di altri **componenti**);
 * Funzione App cioè un **componente** react, cioè porzioni di codice che possono eseguire determinate operazioni (in questo caso visualizzare il contenuto della pagina);
 * L'App viene **esportata** cosicchè possa venir renderizzata;
+Ecco alcune differenze che si possono notare tra l'HTML e il JSX:
+* Si utilizza className al posto di class;
+* Style non prevede una stringa bensì un oggetto Javascript che si differenzia anche esso dal classico css (textAlign anzichè text-align per esempio);
+* La possibilità di poter utilizzare del codice js semplicemente aprendo delle {}
+* Il tag <img> necessita di una chiusura / <img />
 ## **Dynamic commit**
-sadasd
+Innanzitutto tutte le funzioni sono state convertite in classi (questo per dare dinamicità alla pagina, le Card per esempio sono tutte differenti tra loro quindi non possono essere statiche. Anche se in futuro con React Three Fiber grazie agli hook sarà consigliato usare i componenti funzione anzichè componenti classe). 
+Da ora in poi tutte le parti statiche della classe card saranno sostituite da delle variabili js, **possiamo vedere la classe App come la classe PADRE che passa i valori necessari alle classi FIGLIE** (Card per esempio). Per rendere le variabili inizializzabili dal padre è necessario scrivere **this.props.variabile** (in react i props sono i dati passati dal componente padre e ricevuti dal componente figlio). 
 ## **Refactor commit**
 asdsda
 ## **Delete commit**
